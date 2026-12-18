@@ -11,7 +11,7 @@ API RESTful desarrollada con **Node.js, Express y MySQL** para gestionar un sist
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/Dilmap/voting-system-api.git](https://github.com/Dilmap/voting-system-api.git)
+   git clone https://github.com/Dilmap/voting-system-api.git
    cd voting-system-api
    ```
 
